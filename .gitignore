@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+screen_capture.png
+*.jpg
+*.png
+*.jpeg
+.idea/
+.vscode/
+
+out/
