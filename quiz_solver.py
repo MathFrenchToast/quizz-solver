@@ -49,9 +49,9 @@ def capture_image(cam_idx):
         cap.release()
         return None, None
     ts = time.strftime('%Y%m%d_%H%M%S')
-        img_filename = os.path.join('out', f'screenshot_{ts}.png')
+    img_filename = os.path.join('out', f'screenshot_{ts}.png')
     cv2.imwrite(img_filename, frame)
-        print(f"Image captured as '{img_filename}'.")
+    print(f"Image captured as '{img_filename}'.")
     cap.release()
     return frame, img_filename
 
