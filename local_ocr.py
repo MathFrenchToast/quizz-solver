@@ -1,6 +1,8 @@
 import cv2
 import pytesseract
 
+# if you want local OCR and using a text only LLM
+
 def extract_text_from_image(image):
     # Convert to RGB for pytesseract
     rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
